@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+    <style>
+        body {
+            font-family: system-ui, sans-serif;
+            max-width: 700px;
+            margin: 40px auto;
+        }
+
+        select {
+            font-size: 1rem;
+            padding: 6px 10px;
+            margin-bottom: 20px;
+        }
+
+        canvas {
+            max-height: 400px;
+        }
+    </style>
+
+    <script src="fetch-data.js"></script>
+</head>
+
+<body>
+    <label for="regionFilter"><strong>Region:</strong></label>
+    <select id="regionFilter">
+        <option value="northAmerica">North America</option>
+        <option value="europe">Europe</option>
+        <option value="asia">Asia</option>
+    </select>
+
+    <canvas id="salesChart"></canvas>
+
+</body>
+
+</html>
