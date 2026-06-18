@@ -1,0 +1,770 @@
+{
+    "charts_csv_crimes": {
+        "2023": {
+            "dec": {
+                "bus": {
+                    "persons": 64,
+                    "property": 15,
+                    "society": 16,
+                    "total": 95
+                },
+                "rail": {
+                    "persons": 111,
+                    "property": 39,
+                    "society": 379,
+                    "total": 529
+                }
+            }
+        },
+        "2024": {
+            "jan": {
+                "bus": {
+                    "persons": 73,
+                    "property": 22,
+                    "society": 11,
+                    "total": 106
+                },
+                "rail": {
+                    "persons": 81,
+                    "property": 36,
+                    "society": 449,
+                    "total": 566
+                }
+            },
+            "feb": {
+                "bus": {
+                    "persons": 72,
+                    "property": 24,
+                    "society": 8,
+                    "total": 104
+                },
+                "rail": {
+                    "persons": 94,
+                    "property": 32,
+                    "society": 266,
+                    "total": 392
+                }
+            },
+            "mar": {
+                "bus": {
+                    "persons": 49,
+                    "property": 20,
+                    "society": 14,
+                    "total": 83
+                },
+                "rail": {
+                    "persons": 86,
+                    "property": 31,
+                    "society": 351,
+                    "total": 468
+                }
+            },
+            "apr": {
+                "bus": {
+                    "persons": 54,
+                    "property": 17,
+                    "society": 13,
+                    "total": 84
+                },
+                "rail": {
+                    "persons": 102,
+                    "property": 32,
+                    "society": 229,
+                    "total": 363
+                }
+            },
+            "may": {
+                "bus": {
+                    "persons": 80,
+                    "property": 19,
+                    "society": 12,
+                    "total": 111
+                },
+                "rail": {
+                    "persons": 126,
+                    "property": 54,
+                    "society": 407,
+                    "total": 587
+                }
+            },
+            "jun": {
+                "bus": {
+                    "persons": 80,
+                    "property": 35,
+                    "society": 11,
+                    "total": 126
+                },
+                "rail": {
+                    "persons": 94,
+                    "property": 33,
+                    "society": 727,
+                    "total": 854
+                }
+            },
+            "jul": {
+                "bus": {
+                    "persons": 85,
+                    "property": 25,
+                    "society": 44,
+                    "total": 154
+                },
+                "rail": {
+                    "persons": 107,
+                    "property": 35,
+                    "society": 698,
+                    "total": 840
+                }
+            },
+            "aug": {
+                "bus": {
+                    "persons": 75,
+                    "property": 23,
+                    "society": 58,
+                    "total": 156
+                },
+                "rail": {
+                    "persons": 126,
+                    "property": 45,
+                    "society": 912,
+                    "total": 1083
+                }
+            },
+            "sep": {
+                "bus": {
+                    "persons": 81,
+                    "property": 52,
+                    "society": 29,
+                    "total": 162
+                },
+                "rail": {
+                    "persons": 109,
+                    "property": 48,
+                    "society": 845,
+                    "total": 1002
+                }
+            },
+            "oct": {
+                "bus": {
+                    "persons": 73,
+                    "property": 27,
+                    "society": 24,
+                    "total": 124
+                },
+                "rail": {
+                    "persons": 97,
+                    "property": 68,
+                    "society": 415,
+                    "total": 580
+                }
+            },
+            "nov": {
+                "bus": {
+                    "persons": 57,
+                    "property": 29,
+                    "society": 32,
+                    "total": 118
+                },
+                "rail": {
+                    "persons": 108,
+                    "property": 54,
+                    "society": 200,
+                    "total": 362
+                }
+            },
+            "dec": {
+                "bus": {
+                    "persons": 74,
+                    "property": 19,
+                    "society": 42,
+                    "total": 135
+                },
+                "rail": {
+                    "persons": 74,
+                    "property": 40,
+                    "society": 283,
+                    "total": 397
+                }
+            }
+        },
+        "2025": {
+            "jan": {
+                "bus": {
+                    "persons": 59,
+                    "property": 16,
+                    "society": 24,
+                    "total": 99
+                },
+                "rail": {
+                    "persons": 70,
+                    "property": 53,
+                    "society": 268,
+                    "total": 391
+                }
+            },
+            "feb": {
+                "bus": {
+                    "persons": 75,
+                    "property": 27,
+                    "society": 11,
+                    "total": 113
+                },
+                "rail": {
+                    "persons": 76,
+                    "property": 50,
+                    "society": 233,
+                    "total": 359
+                }
+            },
+            "mar": {
+                "bus": {
+                    "persons": 68,
+                    "property": 19,
+                    "society": 12,
+                    "total": 99
+                },
+                "rail": {
+                    "persons": 112,
+                    "property": 42,
+                    "society": 340,
+                    "total": 494
+                }
+            },
+            "apr": {
+                "bus": {
+                    "persons": 59,
+                    "property": 29,
+                    "society": 21,
+                    "total": 109
+                },
+                "rail": {
+                    "persons": 96,
+                    "property": 44,
+                    "society": 236,
+                    "total": 376
+                }
+            },
+            "may": {
+                "bus": {
+                    "persons": 71,
+                    "property": 37,
+                    "society": 35,
+                    "total": 143
+                },
+                "rail": {
+                    "persons": 77,
+                    "property": 41,
+                    "society": 341,
+                    "total": 459
+                }
+            },
+            "jun": {
+                "bus": {
+                    "persons": 51,
+                    "property": 26,
+                    "society": 33,
+                    "total": 110
+                },
+                "rail": {
+                    "persons": 93,
+                    "property": 43,
+                    "society": 256,
+                    "total": 392
+                }
+            },
+            "jul": {
+                "bus": {
+                    "persons": 74,
+                    "property": 18,
+                    "society": 23,
+                    "total": 115
+                },
+                "rail": {
+                    "persons": 103,
+                    "property": 56,
+                    "society": 324,
+                    "total": 483
+                }
+            },
+            "aug": {
+                "bus": {
+                    "persons": 77,
+                    "property": 27,
+                    "society": 42,
+                    "total": 146
+                },
+                "rail": {
+                    "persons": 81,
+                    "property": 44,
+                    "society": 341,
+                    "total": 466
+                }
+            },
+            "sep": {
+                "bus": {
+                    "persons": 62,
+                    "property": 29,
+                    "society": 36,
+                    "total": 127
+                },
+                "rail": {
+                    "persons": 97,
+                    "property": 38,
+                    "society": 299,
+                    "total": 434
+                }
+            },
+            "oct": {
+                "bus": {
+                    "persons": 78,
+                    "property": 17,
+                    "society": 23,
+                    "total": 118
+                },
+                "rail": {
+                    "persons": 80,
+                    "property": 53,
+                    "society": 327,
+                    "total": 460
+                }
+            },
+            "nov": {
+                "bus": {
+                    "persons": 81,
+                    "property": 32,
+                    "society": 14,
+                    "total": 127
+                },
+                "rail": {
+                    "persons": 88,
+                    "property": 35,
+                    "society": 359,
+                    "total": 482
+                }
+            },
+            "dec": {
+                "bus": {
+                    "persons": 69,
+                    "property": 27,
+                    "society": 9,
+                    "total": 105
+                },
+                "rail": {
+                    "persons": 122,
+                    "property": 52,
+                    "society": 484,
+                    "total": 658
+                }
+            }
+        },
+        "2026": {
+            "jan": {
+                "bus": {
+                    "persons": 68,
+                    "property": 20,
+                    "society": 22,
+                    "total": 110
+                },
+                "rail": {
+                    "persons": 99,
+                    "property": 46,
+                    "society": 350,
+                    "total": 495
+                }
+            },
+            "feb": {
+                "bus": {
+                    "persons": 69,
+                    "property": 28,
+                    "society": 36,
+                    "total": 133
+                },
+                "rail": {
+                    "persons": 100,
+                    "property": 42,
+                    "society": 360,
+                    "total": 502
+                }
+            },
+            "mar": {
+                "bus": {
+                    "persons": 78,
+                    "property": 33,
+                    "society": 31,
+                    "total": 142
+                },
+                "rail": {
+                    "persons": 111,
+                    "property": 35,
+                    "society": 337,
+                    "total": 483
+                }
+            }
+        }
+    },
+    "charts_csv_fare": {
+        "2023": {
+            "dec": {
+                "bus": 0,
+                "rail": 318
+            }
+        },
+        "2024": {
+            "jan": {
+                "bus": 2,
+                "rail": 371
+            },
+            "feb": {
+                "bus": 4,
+                "rail": 208
+            },
+            "mar": {
+                "bus": 2,
+                "rail": 257
+            },
+            "apr": {
+                "bus": 4,
+                "rail": 162
+            },
+            "may": {
+                "bus": 3,
+                "rail": 300
+            },
+            "jun": {
+                "bus": 3,
+                "rail": 606
+            },
+            "jul": {
+                "bus": 24,
+                "rail": 590
+            },
+            "aug": {
+                "bus": 35,
+                "rail": 768
+            },
+            "sep": {
+                "bus": 10,
+                "rail": 726
+            },
+            "oct": {
+                "bus": 7,
+                "rail": 270
+            },
+            "nov": {
+                "bus": 1,
+                "rail": 61
+            },
+            "dec": {
+                "bus": 4,
+                "rail": 114
+            }
+        },
+        "2025": {
+            "jan": {
+                "bus": 3,
+                "rail": 144
+            },
+            "feb": {
+                "bus": 1,
+                "rail": 164
+            },
+            "mar": {
+                "bus": 1,
+                "rail": 218
+            },
+            "apr": {
+                "bus": 5,
+                "rail": 148
+            },
+            "may": {
+                "bus": 6,
+                "rail": 214
+            },
+            "jun": {
+                "bus": 16,
+                "rail": 168
+            },
+            "jul": {
+                "bus": 3,
+                "rail": 237
+            },
+            "aug": {
+                "bus": 8,
+                "rail": 241
+            },
+            "sep": {
+                "bus": 13,
+                "rail": 211
+            },
+            "oct": {
+                "bus": 9,
+                "rail": 236
+            },
+            "nov": {
+                "bus": 5,
+                "rail": 278
+            },
+            "dec": {
+                "bus": 1,
+                "rail": 378
+            }
+        },
+        "2026": {
+            "jan": {
+                "bus": 10,
+                "rail": 258
+            },
+            "feb": {
+                "bus": 8,
+                "rail": 270
+            },
+            "mar": {
+                "bus": 11,
+                "rail": 267
+            }
+        }
+    },
+    "charts_csv_riders": {
+        "2023": {
+            "dec": {
+                "bus": 49,
+                "rail": 543
+            }
+        },
+        "2024": {
+            "jan": {
+                "bus": 73,
+                "rail": 678
+            },
+            "feb": {
+                "bus": 50,
+                "rail": 428
+            },
+            "mar": {
+                "bus": 66,
+                "rail": 593
+            },
+            "apr": {
+                "bus": 112,
+                "rail": 407
+            },
+            "may": {
+                "bus": 73,
+                "rail": 655
+            },
+            "jun": {
+                "bus": 53,
+                "rail": 935
+            },
+            "jul": {
+                "bus": 73,
+                "rail": 957
+            },
+            "aug": {
+                "bus": 120,
+                "rail": 1293
+            },
+            "sep": {
+                "bus": 97,
+                "rail": 1049
+            },
+            "oct": {
+                "bus": 61,
+                "rail": 596
+            },
+            "nov": {
+                "bus": 92,
+                "rail": 628
+            },
+            "dec": {
+                "bus": 92,
+                "rail": 648
+            }
+        },
+        "2025": {
+            "jan": {
+                "bus": 80,
+                "rail": 453
+            },
+            "feb": {
+                "bus": 56,
+                "rail": 305
+            },
+            "mar": {
+                "bus": 38,
+                "rail": 398
+            },
+            "apr": {
+                "bus": 30,
+                "rail": 74
+            },
+            "may": {
+                "bus": 96,
+                "rail": 493
+            },
+            "jun": {
+                "bus": 55,
+                "rail": 438
+            },
+            "jul": {
+                "bus": 69,
+                "rail": 529
+            },
+            "aug": {
+                "bus": 81,
+                "rail": 560
+            },
+            "sep": {
+                "bus": 84,
+                "rail": 467
+            },
+            "oct": {
+                "bus": 70,
+                "rail": 486
+            },
+            "nov": {
+                "bus": 47,
+                "rail": 559
+            },
+            "dec": {
+                "bus": 76,
+                "rail": 741
+            }
+        },
+        "2026": {
+            "jan": {
+                "bus": 64,
+                "rail": 555
+            },
+            "feb": {
+                "bus": 77,
+                "rail": 583
+            },
+            "mar": {
+                "bus": 14,
+                "rail": 575
+            }
+        }
+    },
+    "charts_csv_ridership": {
+        "2023": {
+            "12": {
+                "bus": 18445490,
+                "rail": 5112120
+            }
+        },
+        "2024": {
+            "1": {
+                "bus": 18981615,
+                "rail": 5165927
+            },
+            "2": {
+                "bus": 18073168,
+                "rail": 5142711
+            },
+            "3": {
+                "bus": 20163068,
+                "rail": 5717630
+            },
+            "4": {
+                "bus": 20504450,
+                "rail": 5705850
+            },
+            "5": {
+                "bus": 21282794,
+                "rail": 5887366
+            },
+            "6": {
+                "bus": 19531545,
+                "rail": 5649930
+            },
+            "7": {
+                "bus": 19676497,
+                "rail": 5789887
+            },
+            "8": {
+                "bus": 21147858,
+                "rail": 5918588
+            },
+            "9": {
+                "bus": 20912410,
+                "rail": 5862110
+            },
+            "10": {
+                "bus": 22498869,
+                "rail": 6307805
+            },
+            "11": {
+                "bus": 20031255,
+                "rail": 5887535
+            },
+            "12": {
+                "bus": 19799324,
+                "rail": 5615373
+            }
+        },
+        "2025": {
+            "1": {
+                "bus": 20041153,
+                "rail": 5317210
+            },
+            "2": {
+                "bus": 18712048,
+                "rail": 5316536
+            },
+            "3": {
+                "bus": 20700814,
+                "rail": 5810578
+            },
+            "4": {
+                "bus": 20765884,
+                "rail": 5957816
+            },
+            "5": {
+                "bus": 21544924,
+                "rail": 5908617
+            },
+            "6": {
+                "bus": 18444542,
+                "rail": 5388802
+            },
+            "7": {
+                "bus": 18117505,
+                "rail": 5642215
+            },
+            "8": {
+                "bus": 19470688,
+                "rail": 5762541
+            },
+            "9": {
+                "bus": 20300303,
+                "rail": 5960493
+            },
+            "10": {
+                "bus": 21369279,
+                "rail": 6324308
+            },
+            "11": {
+                "bus": 18219460,
+                "rail": 5601111
+            },
+            "12": {
+                "bus": 19256781,
+                "rail": 5765379
+            }
+        },
+        "2026": {
+            "1": {
+                "bus": 18720934,
+                "rail": 5671161
+            },
+            "2": {
+                "bus": 18090628,
+                "rail": 5428324
+            },
+            "3": {
+                "bus": 20492451,
+                "rail": 6308296
+            }
+        }
+    }
+}
