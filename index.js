@@ -137,6 +137,17 @@ function processCrimesData() {
                     return accumulator;
                 }, {});
 
+                // Modify for chart.js format
+                let crimeDataSource = {
+                    'all': {},
+                    'bus': {},
+                    'rail': {}
+                };
+
+
+
+
+
                 fs.writeFile(`processed/${filePaths.crimes.processed}`, JSON.stringify(CrimeData.crimes), err => {
                     if (err) { console.error(err); } else {
                         console.log(`processed/${filePaths.crimes.processed} written successfully`);

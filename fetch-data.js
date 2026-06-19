@@ -22,7 +22,9 @@ document.addEventListener("DOMContentLoaded", function () {
         const crimesData = response[1];
         const fareData = response[2];
         const ridershipData = response[3];
-        console.log(response);
+        // console.log(response);
+
+        
 
         // ---------------------------------------------------------------
         // 1. Define each "data source" the filter can switch between.
@@ -88,7 +90,13 @@ document.addEventListener("DOMContentLoaded", function () {
             salesChart.update();
         });
 
-
+        let buttonsCrime = document.querySelectorAll('#crime button');
+        buttonsCrime.forEach(elem => {
+            elem.addEventListener('click', event => {
+                const filter = event.target.getAttribute('data-filter');
+                
+            });
+        });
 
     });
 });
